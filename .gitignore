@@ -1,10 +1,12 @@
 .anchor
-.cargo
+.cargo/*
+!.cargo/config.toml
 .vercel
 .DS_Store
 **/.DS_Store
 **/target
 **/*.rs.bk
+**/*.tsbuildinfo
 dist
 docs
 node_modules

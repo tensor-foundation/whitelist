@@ -25,10 +25,7 @@
     "@metaplex-foundation/shank-js": "^0.1.7",
     "codama": "1.0.0",
     "typescript": "^5.4.2",
-    "zx": "^7.2.3"
+    "zx": "^8.8.5"
   },
-  "packageManager": "pnpm@9.14.0",
-  "dependencies": {
-    "@types/uuid": "^10.0.0"
-  }
+  "packageManager": "pnpm@11.29.1+sha512.c13adfdbf6ba9addb9714ca4dc9538819d49c16ed3f142ff1d509c259df825378f6884aa6c673b0c67ded5d08e7ca5e052393a4d638f72ef3981472989836c73"
 }

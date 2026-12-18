@@ -8,7 +8,7 @@ import './dump.mjs';
 // Build the programs.
 await Promise.all(
   getProgramFolders().map(async (folder) => {
-    await $`cd ${path.join(workingDirectory, folder)}`.quiet();
+    await $({ quiet: true })`cd ${path.join(workingDirectory, folder)}`;
     await $`cargo-build-sbf ${argv._}`;
   })
 );
