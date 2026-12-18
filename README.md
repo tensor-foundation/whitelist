@@ -42,9 +42,9 @@ This new Whitelist program is currently deployed to devnet, and will be deployed
 
 You need the following tools installed to build the project:
 
-- pnpm v9+
+- pnpm v11+
 - rust v1.78.0
-- node v18+
+- node v22.13+
 - solana v1.17.23
 - anchor v0.29.0
 
