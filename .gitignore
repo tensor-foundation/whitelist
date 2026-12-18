@@ -5,6 +5,7 @@
 **/.DS_Store
 **/target
 **/*.rs.bk
+**/*.tsbuildinfo
 dist
 docs
 node_modules
